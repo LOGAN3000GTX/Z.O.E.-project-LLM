@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ZOE local chat interface">
+  <title>ZOE — Local HMI</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+
+<body>
+  <div class="shell">
+    <header class="header">
+      <a class="brand" href="/" aria-label="ZOE home"><span class="emblem" aria-hidden="true">Z</span><span>Z.O.E.<small>OPERATOR INTERFACE</small></span></a>
+      <span class="mode">01 / TEXT CHANNEL</span>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">LOCAL STATION</p>
+        <h1 id="page-title">Standing by, commander.</h1>
+        <p>Talk to ZOE about Ace Co        def put(event):
+mbat and your project. Replies are generated on your Raspberry Pi.</p>
+      </section>
+      <section class="connection" aria-label="Connection">
+        <div><span id="connection-status" class="status" role="status">Checking connection…</span><span id="model-name" class="model">Ollama</span></div>
+        <button id="check-connection" type="button">Check connection</button>
+      </section>
+
+      <p id="connection-detail" class="connection-detail" role="status"></p>
+      <img id="cam" alt="ZOE camera" style="display:none;max-width:100%">
+      <section class="chat" aria-label="Chat with ZOE">
+        <div class="chat-heading"><h2>Conversation</h2><button id="new-chat" type="button">New conversation</button></div>
+        <div id="messages" class="messages" role="log" aria-live="polite" aria-relevant="additions text">
+          <p id="empty-chat" class="empty-chat">Try “What does Z.O.E. mean in Ace Combat?”</p>
+        </div>
+        <p id="thinking" class="thinking" role="status" hidden><span id="thinking-label">ZOE is preparing a reply…</span> <span id="elapsed" aria-hidden="true"></span></p>
+        <p id="chat-error" class="error" role="alert" hidden></p>
+        <form id="chat-form">
+
+          <label for="message">Message ZOE</label>
+          <div class="composer"><textarea id="message" rows="2" maxlength="4000" placeholder="Ask ZOE…" required></textarea>
+          <button id="mic" type="button" aria-label="Record voice">🎤</button>
+          <button id="stop" type="button" hidden>Stop</button>
+          <button id="send" class="primary" type="submit" disabled>Send <span aria-hidden="true">↗</span></button>
+        </div>
+          <div class="composer-note"><span>Enter to send · Shift + Enter for a new line</span><span>English replies · history clears when you refresh</span></div>
+        </form>
+      </section>
+    </main>
+    <footer><span>ZOE HMI / 0.2</span><span>Text chat · hardware control is not connected</span></footer>
+  </div>
+</body>
+</html>
