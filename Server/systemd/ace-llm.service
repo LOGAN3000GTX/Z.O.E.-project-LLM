@@ -1,0 +1,20 @@
+# Keeps the model loaded from boot, so the first question never waits for a cold start.
+# Install:
+#   sudo cp systemd/ace-llm.service /etc/systemd/system/
+#   sudo sed -i "s#/home/pi#$HOME#g; s#User=pi#User=$USER#" /etc/systemd/system/ace-llm.service
+#   sudo systemctl daemon-reload && sudo systemctl enable --now ace-llm
+[Unit]
+Description=Ace Combat LLM server (llama.cpp)
+After=network.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/ace-combat-pi-llm
+ExecStart=/home/pi/ace-combat-pi-llm/start_server.sh
+Restart=on-failure
+# allow --mlock to pin the model in RAM
+LimitMEMLOCK=infinity
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target

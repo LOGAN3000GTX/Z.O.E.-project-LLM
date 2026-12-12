@@ -1,0 +1,15 @@
+# Optional: runs the agent's HTTP API (port 8000) so other parts of your project can ask questions.
+# Install the same way as ace-llm.service.
+[Unit]
+Description=Ace Combat lore agent API
+After=ace-llm.service
+Requires=ace-llm.service
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/ace-combat-pi-llm
+ExecStart=/usr/bin/python3 /home/pi/ace-combat-pi-llm/ace_agent.py --serve --host 0.0.0.0 --port 8000
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

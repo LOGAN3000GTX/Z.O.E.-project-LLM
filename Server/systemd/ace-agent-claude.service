@@ -1,0 +1,22 @@
+# ACE-AI with Claude as the brain: starts at boot, no local model needed.
+# The API key is read from ~/.config/ace-ai/env (ANTHROPIC_API_KEY=sk-ant-...), chmod 600.
+# Install:
+#   sudo cp systemd/ace-agent-claude.service /etc/systemd/system/
+#   sudo sed -i "s#/home/pi#$HOME#g; s#User=pi#User=$USER#" /etc/systemd/system/ace-agent-claude.service
+#   sudo systemctl daemon-reload && sudo systemctl enable --now ace-agent-claude
+# If other devices must reach it, change --host to 0.0.0.0 AND put ACE_API_TOKEN=... in the env file.
+[Unit]
+Description=Ace Combat lore agent API (Claude backend)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/ace-combat-pi-llm
+EnvironmentFile=-/home/pi/.config/ace-ai/env
+ExecStart=/usr/bin/python3 /home/pi/ace-combat-pi-llm/ace_agent.py --backend claude --serve --host 127.0.0.1 --port 8000
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

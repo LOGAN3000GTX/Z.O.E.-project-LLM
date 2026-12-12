@@ -1,0 +1,129 @@
+[
+ {
+  "q": "Who is Pixy?",
+  "expect": [
+   "Larry",
+   "Foulke",
+   "Galm",
+   "Cipher"
+  ]
+ },
+ {
+  "q": "What is Stonehenge?",
+  "expect": [
+   "railgun",
+   "Ulysses"
+  ]
+ },
+ {
+  "q": "Who is Yellow 13?",
+  "expect": [
+   "Yellow Squadron",
+   "Erusea"
+  ]
+ },
+ {
+  "q": "Who were the members of Wardog Squadron?",
+  "expect": [
+   "Blaze",
+   "Edge",
+   "Chopper",
+   "Archer"
+  ]
+ },
+ {
+  "q": "Who is Talisman's wingman?",
+  "expect": [
+   "Shamrock",
+   "Lampert"
+  ]
+ },
+ {
+  "q": "Why was Trigger sent to Spare Squadron?",
+  "expect": [
+   "Harling"
+  ]
+ },
+ {
+  "q": "Who is Mr. X in Ace Combat 7?",
+  "expect": [
+   "Mihaly",
+   "Sirin"
+  ]
+ },
+ {
+  "q": "What did Belka do on June 6, 1995?",
+  "expect": [
+   "nuclear",
+   "seven",
+   "7"
+  ]
+ },
+ {
+  "q": "When is Ace Combat 8 set?",
+  "expect": [
+   "2029"
+  ]
+ },
+ {
+  "q": "What is the best pizza topping?",
+  "expect": [
+   "lore notes",
+   "Ace Combat"
+  ]
+ },
+ {
+  "q": "What is Ace Combat?",
+  "expect": [
+   "flight",
+   "Project Aces",
+   "Bandai"
+  ]
+ },
+ {
+  "q": "How many Ace Combat games are there?",
+  "expect": [
+   "9",
+   "nine",
+   "14"
+  ]
+ },
+ {
+  "q": "Что такое Ace Combat?",
+  "expect": [
+   "flight",
+   "авиа",
+   "самол",
+   "Bandai",
+   "Project Aces"
+  ]
+ },
+ {
+  "q": "Сколько игр в серии Ace Combat?",
+  "expect": [
+   "9",
+   "девят",
+   "14"
+  ]
+ },
+ {
+  "q": "Кто такой Мистер X?",
+  "expect": [
+   "Mihaly",
+   "Михай",
+   "Sirin",
+   "Сирин"
+  ]
+ },
+ {
+  "q": "Кто такой Триггер?",
+  "expect": [
+   "Trigger",
+   "Триггер",
+   "Harling",
+   "Харлинг",
+   "Osea",
+   "Осе"
+  ]
+ }
+]
